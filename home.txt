@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Global Lottery</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f4f4f4; }
+    header { background: #0b3d91; color: white; padding: 20px; text-align: center; }
+    section { padding: 30px; }
+    .btn { background: #0b3d91; color: white; padding: 12px 20px; text-decoration: none; border-radius: 5px; }
+    .box { background: white; padding: 20px; margin-bottom: 20px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Global Lottery System</h1>
+  <p>Participate for FREE & Win Cash or Cars</p>
+  <a href="participate.html" class="btn">Participate Now</a>
+</header>
+
+<section>
+  <div class="box">
+    <h2>How It Works</h2>
+    <ol>
+      <li>Participate for free</li>
+      <li>Choose Cash or Car</li>
+      <li>Pick random numbers</li>
+      <li>Winners pay applicable tax & clearance fee</li>
+    </ol>
+  </div>
+
+  <div class="box">
+    <h2>Important Notice</h2>
+    <p>
+      Participation is FREE. Winners are responsible for government tax
+      and clearance fees before prize release.
+    </p>
+  </div>
+</section>
+
+</body>
+</html>
